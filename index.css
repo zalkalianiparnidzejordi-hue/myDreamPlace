@@ -261,6 +261,16 @@ form{
         font-size: 28px;
         line-height: 140%;
         letter-spacing: 0%;
-        
+    }
+    a{
+         text-decoration: none;
+         color: #2F80ED;
+    }
+}
+.sectionFinal{
+    display: flex;
+    div{
+        display: flex;
+        flex-direction: column;
     }
 }
