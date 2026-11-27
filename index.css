@@ -12,6 +12,8 @@ p{
     padding: 0;
 }
 header{
+    padding-top: 24px;
+    padding-bottom: 37px;
     display: flex;
     justify-content: space-between;
     font-family: Arial, Helvetica, sans-serif;
