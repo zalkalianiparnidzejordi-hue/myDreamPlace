@@ -247,4 +247,7 @@ form{
 .explore{
     max-width: 820px;
     width: 100%;
+    .explorep{
+        
+    }
 }
