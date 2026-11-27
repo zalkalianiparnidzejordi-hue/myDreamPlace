@@ -274,6 +274,7 @@ form{
     div{
         display: flex;
         flex-direction: column;
+        gap: 10px;
         a{
             text-decoration: none;
             color: #2F80ED;
