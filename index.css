@@ -269,9 +269,14 @@ form{
 }
 .sectionFinal{
     display: flex;
-    justify-content: center;
+    justify-content: space-around;
+    margin-top: 80px;
     div{
         display: flex;
         flex-direction: column;
+        a{
+            text-decoration: none;
+            color: #2F80ED;
+        }
     }
 }
