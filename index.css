@@ -5,6 +5,7 @@ body{
     flex-direction: column;
     align-items: center;
     display: flex;
+    font-family: Arial, Helvetica, sans-serif;
 }
 p{
     margin: 0;
@@ -146,4 +147,103 @@ form{
         font-size: 15px;
         cursor: pointer;
     }
+}
+.advertencia{
+    width: 100%;
+    max-width: 1240px;
+    background-color: #FCEFCA;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin-top: 75px ;
+    border-radius: 8px;
+    p{
+        padding-left: 19px;
+    }
+    img{
+        padding-left: 24px;
+    }
+}
+.enjoy{
+    width: 100%;
+    max-width: 504px;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-top: 50px;
+}
+.plan{
+    width: 100%;
+    max-width: 610px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 2%;
+    padding-top: 16px;
+}
+.imagenes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 30px;
+    p{
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 2%;
+        padding-top: 6px;
+
+    }
+    .pais{
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        padding-top: 14px;
+    }
+}
+.relative{
+    position: relative;
+}
+ .absoluteS{
+     position: absolute;
+ }
+ .absoluteR{
+     position: absolute;
+     left: 34%;
+ }
+ .absoluteM{
+     position: absolute;
+     left: 68%;
+ }
+ .absoluteSp{
+     position: absolute;
+     width: 100%;
+     max-width: 360px;
+     color: white;
+     left: 40%;
+ }
+ .absoluteRp{
+     position: absolute;
+     width: 100%;
+     max-width: 360px;
+     left: 35%;
+     color: white;
+ }
+ .absoluteMp{
+     position: absolute;
+     width: 100%;
+     max-width: 360px;
+     color: white;
+ }
+ .popular{
+    padding-top: 304px;
+ }
+.fondomovil{
+    margin-top: 60px;
+}
+.explore{
+    
 }
