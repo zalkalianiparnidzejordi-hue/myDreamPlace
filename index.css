@@ -286,5 +286,12 @@ form{
             text-decoration: none;
             color: #2F80ED;
         }
+        .caption{
+            font-weight: 500;
+            font-style: Medium;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 2%;
+        }
     }
 }
