@@ -244,18 +244,23 @@ form{
 .fondomovil{
     margin-top: 60px;
 }
-.explore{
+.explorepadre{
+    display: flex;
+    justify-content: center;
+}
+.explore{   
+    display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     max-width: 820px;
     width: 100%;
+    margin-top: 80px;
     .explorep{
         font-weight: 600;
         font-size: 28px;
         line-height: 140%;
         letter-spacing: 0%;
-        text-align: center;
-        vertical-align: middle;
-
+        
     }
 }
